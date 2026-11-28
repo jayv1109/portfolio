@@ -3,392 +3,299 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Jayvee Rondina | SEO Specialist &amp; WordPress Developer</title>
-  <meta name="description" content="SEO Specialist and former Software Engineer helping websites grow through technical SEO, content strategy, and WordPress development." />
+  <title>SEO Services &amp; WordPress Development | Jayvee Rondina</title>
+  <meta name="description" content="SEO specialist and WordPress developer. I build fast WordPress websites engineered to rank, then grow them with technical SEO, content and link building." />
+  <meta name="theme-color" content="#08111f" />
   <link rel="canonical" href="https://jayvee-rondina.vercel.app/" />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://jayvee-rondina.vercel.app/" />
   <meta property="og:image" content="https://jayvee-rondina.vercel.app/assets/1000026392-1024x1024.webp" />
-  <meta property="og:title" content="Jayvee Rondina | SEO Specialist &amp; WordPress Developer" />
-  <meta property="og:description" content="SEO Specialist and former Software Engineer helping websites grow through technical SEO, content strategy, and WordPress development." />
+  <meta property="og:title" content="SEO Services &amp; WordPress Development | Jayvee Rondina" />
+  <meta property="og:description" content="I build fast WordPress websites engineered to rank, then grow them with technical SEO, content and link building." />
   <meta name="twitter:card" content="summary" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" />
-  <link rel="stylesheet" href="/style.css" />
-  <link rel="stylesheet" href="/seo-style.css" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@500;700&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" />
+  <link rel="stylesheet" href="/main.css" />
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Person",
-  "name": "Jayvee Rondina",
-  "url": "https://jayvee-rondina.vercel.app/",
-  "image": "https://jayvee-rondina.vercel.app/assets/1000026392-1024x1024.webp",
-  "sameAs": ["https://www.linkedin.com/in/jayvee-rondina-7b73b1191/"],
-  "jobTitle": "SEO Specialist",
-  "knowsAbout": [
-    "Search Engine Optimization",
-    "WordPress",
-    "Elementor",
-    "SEO Content",
-    "Web Development"
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://jayvee-rondina.vercel.app/#person",
+      "name": "Jayvee Rondina",
+      "url": "https://jayvee-rondina.vercel.app/",
+      "image": "https://jayvee-rondina.vercel.app/assets/1000026392-1024x1024.webp",
+      "sameAs": ["https://www.linkedin.com/in/jayvee-rondina-7b73b1191/"],
+      "jobTitle": "SEO Specialist & WordPress Developer",
+      "knowsAbout": ["Search Engine Optimization", "Technical SEO", "SEO Content", "Link Building", "WordPress", "Elementor", "Web Development"]
+    },
+    {
+      "@type": "ProfessionalService",
+      "@id": "https://jayvee-rondina.vercel.app/#service",
+      "name": "Jayvee Rondina - SEO & WordPress Development",
+      "url": "https://jayvee-rondina.vercel.app/",
+      "image": "https://jayvee-rondina.vercel.app/assets/1000026392-1024x1024.webp",
+      "founder": { "@id": "https://jayvee-rondina.vercel.app/#person" },
+      "areaServed": "Worldwide",
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Services",
+        "itemListElement": [
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Technical SEO Audit" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "SEO Content Writing" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Link Building" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "WordPress Website Development" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "WordPress Speed Optimization" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "WordPress Care & Maintenance" } }
+        ]
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        { "@type": "Question", "name": "How long does SEO take to show results?", "acceptedAnswer": { "@type": "Answer", "text": "Technical fixes can show impact within weeks. Content and link building usually show steady growth over 3 to 6 months. I report monthly so you can see what is moving." } },
+        { "@type": "Question", "name": "Can you build my website and do the SEO?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. That is my specialty. Because I build in WordPress myself, SEO is part of the structure, speed and content from day one instead of a fix-it-later project." } },
+        { "@type": "Question", "name": "Will a redesign hurt my current rankings?", "acceptedAnswer": { "@type": "Answer", "text": "Not if it is done carefully. I map existing URLs, keep or redirect them properly and carry over on-page SEO so you keep the rankings you have already earned." } },
+        { "@type": "Question", "name": "What do I get in the free audit?", "acceptedAnswer": { "@type": "Answer", "text": "A short report covering your biggest technical SEO issues, quick wins and keyword opportunities, with clear next steps. No obligation." } }
+      ]
+    }
   ]
 }
   </script>
 </head>
 <body>
-  <!-- NAVIGATION -->
+  <a class="skip-link" href="#main">Skip to content</a>
+
   <header class="header">
-    <nav class="navbar container">
-      <a href="/" class="logo">
-        JR<span>.</span>
-      </a>
-
-      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">
-        ☰
-      </button>
-
+    <nav class="navbar container" aria-label="Main">
+      <a href="/" class="logo"><b>&lt;JR/&gt;</b>Jayvee Rondina</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false" aria-controls="navLinks">☰</button>
       <ul class="nav-links" id="navLinks">
-        <li><a href="/">Home</a></li>
-        <li><a href="/#about">About</a></li>
-        <li><a href="/#experience">Experience</a></li>
         <li><a href="/#services">Services</a></li>
+        <li><a href="/#results">Results</a></li>
+        <li><a href="/#about">About</a></li>
+        <li><a href="/#process">Process</a></li>
         <li><a href="/seo-works-and-wins/">SEO Works</a></li>
-        <li><a href="/#contact">Contact</a></li>
+        <li class="nav-cta"><a href="/#contact" class="btn btn-primary btn-sm">Free site audit</a></li>
       </ul>
     </nav>
   </header>
 
-<main>
+  <main id="main">
     <!-- HERO -->
-    <section class="hero" id="home">
-      <div class="blob blob-one"></div>
-      <div class="blob blob-two"></div>
-
-      <div class="container hero-content">
-        <div class="hero-text">
-          <div class="availability">
-            <span></span>
-            Available for opportunities
+    <div class="container">
+      <section class="hero" id="home">
+        <div>
+          <span class="spec mono">SPEC: SEO SPECIALIST + WORDPRESS DEVELOPER</span>
+          <h1>I build WordPress websites <em>engineered to rank</em>.</h1>
+          <p class="lead">Most developers ignore SEO, and most SEOs can't code. I do both. You get one person for a fast, well-built site and the strategy that gets it found on Google.</p>
+          <div class="cta-row">
+            <a href="#contact" class="btn btn-primary">Get a free site audit →</a>
+            <a href="#services" class="btn btn-ghost">See services</a>
           </div>
-
-          <p class="eyebrow">I AM</p>
-
-          <h1>
-            Jayvee
-            <span>Rondina</span>
-          </h1>
-
-          <h2>
-            Engineer.
-            <em>SEO Specialist.</em>
-            WordPress Developer.
-          </h2>
-
-          <p class="hero-description">
-            I combine technical development experience with SEO
-            strategy to build websites that are fast, user-focused,
-            search-friendly, and designed to generate measurable growth.
-          </p>
-
-          <div class="hero-buttons">
-            <a href="#contact" class="btn btn-primary">
-              Hire Me
-              <span>↗</span>
-            </a>
-            <a href="/seo-works-and-wins/" class="seo-work-btn">
-                Explore SEO Work ↗
-            </a>
+          <div class="creds">
+            <div><b>~4 yrs</b>in SEO</div>
+            <div><b>2,000+</b>SEO content pieces</div>
+            <div><b>Ex-SWE</b>software engineer</div>
           </div>
         </div>
 
-        <div class="hero-card">
-          <div class="profile-placeholder">
-            <img
-              src="/assets/1000026392-1024x1024.webp" width="1024" height="1024"
-              alt="Jayvee Rondina"
-              class="profile-photo"
-            />
+        <div class="anatomy">
+          <div class="anatomy-head mono"><span>FIG. 01: ANATOMY OF A PAGE THAT RANKS</span><span aria-hidden="true">hover ↓</span></div>
+          <svg viewBox="0 0 520 330" role="img" aria-label="Wireframe of a web page with six SEO elements labelled: title and meta, navigation, H1 heading, images, internal links, and call to action with schema">
+            <rect x="1" y="1" width="518" height="328" rx="10" fill="#0c1729" stroke="#2b4470" stroke-width="1.5"/>
+            <rect x="1" y="1" width="518" height="26" rx="10" fill="#1a2d50"/>
+            <circle cx="16" cy="14" r="4" fill="#ff6a2b"/><circle cx="30" cy="14" r="4" fill="#5d6f88"/><circle cx="44" cy="14" r="4" fill="#5d6f88"/>
+            <rect class="z" data-k="1" x="70" y="7" width="250" height="14" rx="7"/>
+            <text x="82" y="18" font-family="JetBrains Mono, monospace" font-size="9" fill="#e8eef8">&lt;title&gt;Plumber in Cebu | 24/7…</text>
+            <rect class="z" data-k="2" x="20" y="40" width="480" height="24" rx="4"/>
+            <rect class="z" data-k="3" x="20" y="76" width="290" height="38" rx="4"/>
+            <rect x="20" y="124" width="270" height="8" rx="4" fill="#22375c"/><rect x="20" y="140" width="240" height="8" rx="4" fill="#22375c"/>
+            <rect class="z" data-k="6" x="20" y="162" width="120" height="30" rx="6"/>
+            <rect class="z" data-k="4" x="330" y="76" width="170" height="116" rx="6"/>
+            <path d="M350 170 l35 -40 l25 25 l20 -18 l50 33z" fill="#2b4470"/>
+            <rect class="z" data-k="5" x="20" y="212" width="480" height="56" rx="6"/>
+            <rect x="36" y="226" width="130" height="8" rx="4" fill="#22375c"/><rect x="36" y="242" width="100" height="8" rx="4" fill="#22375c"/>
+            <rect x="190" y="226" width="130" height="8" rx="4" fill="#22375c"/><rect x="190" y="242" width="100" height="8" rx="4" fill="#22375c"/>
+            <rect x="344" y="226" width="130" height="8" rx="4" fill="#22375c"/><rect x="344" y="242" width="100" height="8" rx="4" fill="#22375c"/>
+            <rect class="z" data-k="6" x="20" y="282" width="480" height="34" rx="6"/>
+            <text x="36" y="303" font-family="JetBrains Mono, monospace" font-size="9" fill="#8193ad">{ "@type": "LocalBusiness", "areaServed": "Cebu" }</text>
+            <g class="pin" data-k="1"><circle cx="330" cy="14" r="10"/><text x="326.5" y="18">1</text></g>
+            <g class="pin" data-k="2"><circle cx="500" cy="52" r="10"/><text x="496.5" y="56">2</text></g>
+            <g class="pin" data-k="3"><circle cx="310" cy="80" r="10"/><text x="306.5" y="84">3</text></g>
+            <g class="pin" data-k="4"><circle cx="500" cy="80" r="10"/><text x="496.5" y="84">4</text></g>
+            <g class="pin" data-k="5"><circle cx="500" cy="216" r="10"/><text x="496.5" y="220">5</text></g>
+            <g class="pin" data-k="6"><circle cx="140" cy="166" r="10"/><text x="136.5" y="170">6</text></g>
+          </svg>
+          <ul class="legend">
+            <li class="lg" data-k="1"><b>01</b>Title &amp; meta</li>
+            <li class="lg" data-k="2"><b>02</b>Clean navigation</li>
+            <li class="lg" data-k="3"><b>03</b>Keyword-led H1</li>
+            <li class="lg" data-k="4"><b>04</b>Optimized images</li>
+            <li class="lg" data-k="5"><b>05</b>Internal links</li>
+            <li class="lg" data-k="6"><b>06</b>CTA + schema</li>
+          </ul>
+          <div class="scores">
+            <span>Target Lighthouse scores</span>
+            <div class="ring"><svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="15" fill="none" stroke="#22365a" stroke-width="3"/><circle cx="18" cy="18" r="15" fill="none" stroke="#2ee59d" stroke-width="3" stroke-dasharray="90 100" pathLength="100" transform="rotate(-90 18 18)"/><text x="18" y="22" text-anchor="middle" font-size="10" font-weight="700" fill="#e8eef8">90+</text></svg>Speed</div>
+            <div class="ring"><svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="15" fill="none" stroke="#22365a" stroke-width="3"/><circle cx="18" cy="18" r="15" fill="none" stroke="#2ee59d" stroke-width="3" stroke-dasharray="100 100" pathLength="100" transform="rotate(-90 18 18)"/><text x="18" y="22" text-anchor="middle" font-size="10" font-weight="700" fill="#e8eef8">100</text></svg>SEO</div>
+            <div class="ring"><svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="15" fill="none" stroke="#22365a" stroke-width="3"/><circle cx="18" cy="18" r="15" fill="none" stroke="#2ee59d" stroke-width="3" stroke-dasharray="95 100" pathLength="100" transform="rotate(-90 18 18)"/><text x="18" y="22" text-anchor="middle" font-size="10" font-weight="700" fill="#e8eef8">95+</text></svg>A11y</div>
           </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- PROOF STRIP -->
+    <div class="strip">
+      <div class="container strip-inner">
+        <span><b>19 → 1.8K</b>monthly organic traffic</span>
+        <span><b>13 → 203</b>ranking keywords</span>
+        <span><b>29 → 214</b>backlinks</span>
+        <span><b>DR 4 → 14</b>domain rating</span>
+      </div>
+    </div>
+
+    <!-- SERVICES -->
+    <section id="services">
+      <div class="container">
+        <div class="section-head">
+          <div><span class="tag">§ 02 · Services</span><h2>Two services. One system.</h2></div>
+          <p>Hire me for one, or get the full build-and-rank package. Everything is documented, measurable and handed over cleanly.</p>
+        </div>
+        <div class="cols">
+          <article class="col">
+            <div class="col-h"><h3>SEO Services</h3><span class="mono" style="color:var(--muted)">get found</span></div>
+            <ul>
+              <li><b>A.</b><div><strong>Technical SEO audit</strong><span>Crawlability, indexing, site structure, schema and Core Web Vitals</span></div></li>
+              <li><b>B.</b><div><strong>Keyword &amp; content strategy</strong><span>Topic clusters mapped to what your customers search for</span></div></li>
+              <li><b>C.</b><div><strong>SEO content writing</strong><span>Blogs and service pages that rank and convert</span></div></li>
+              <li><b>D.</b><div><strong>Link building</strong><span>White-hat backlinks that grow your authority</span></div></li>
+            </ul>
+          </article>
+          <article class="col">
+            <div class="col-h"><h3>WordPress Development</h3><span class="mono" style="color:var(--muted)">get built</span></div>
+            <ul>
+              <li><b>A.</b><div><strong>New website builds</strong><span>Custom WordPress / Elementor sites, mobile-first</span></div></li>
+              <li><b>B.</b><div><strong>Redesigns &amp; migrations</strong><span>Modernize your site without losing rankings</span></div></li>
+              <li><b>C.</b><div><strong>Speed optimization</strong><span>Faster loading, better Core Web Vitals and scores</span></div></li>
+              <li><b>D.</b><div><strong>Care &amp; maintenance</strong><span>Updates, backups, fixes and monitoring</span></div></li>
+            </ul>
+          </article>
+        </div>
+        <div class="combo">
+          <div><strong>Build + Rank package</strong><p>A new WordPress site with technical SEO, keyword-mapped pages and schema built in, so you launch ready to rank instead of fixing it later.</p></div>
+          <a href="#contact" class="btn btn-primary">Ask about it →</a>
         </div>
       </div>
     </section>
 
-    <!-- EXPERTISE -->
-    <section class="expertise-section">
-      <div class="container">
-        <div class="section-heading center">
-          <p class="eyebrow">WHAT I SPECIALIZE IN</p>
-          <h2>
-            SEO meets
-            <span>technology.</span>
-          </h2>
+    <!-- RESULTS -->
+    <section id="results" style="padding-top:0">
+      <div class="container results">
+        <div class="results-intro">
+          <span class="tag">§ 03 · Proof</span>
+          <h2>Measured, not guessed.</h2>
+          <p>A blog SEO campaign I managed, tracked in Ahrefs from December 2023 to March 2024.</p>
+          <div class="metrics">
+            <div class="metric"><small>Organic traffic</small><b>1.8K</b><span>▲ from 19</span></div>
+            <div class="metric"><small>Organic keywords</small><b>203</b><span>▲ from 13</span></div>
+            <div class="metric"><small>Backlinks</small><b>214</b><span>▲ from 29</span></div>
+            <div class="metric"><small>Domain rating</small><b>DR 14</b><span>▲ from 4</span></div>
+          </div>
         </div>
-
-        <div class="expertise-pills">
-          <div class="expertise-pill"><span>01</span> On-Page SEO</div>
-          <div class="expertise-pill"><span>02</span> Off-Page SEO</div>
-          <div class="expertise-pill"><span>03</span> Technical SEO</div>
-          <div class="expertise-pill"><span>04</span> SEO Content</div>
-          <div class="expertise-pill"><span>05</span> WordPress</div>
-          <div class="expertise-pill"><span>06</span> Elementor</div>
+        <div>
+<pre class="code" aria-label="Client feedback on my content"><span class="c">// what clients said in content QC</span>
+<span class="k">const</span> feedback = [
+  <span class="s">"detailed, organized, useful"</span>,
+  <span class="s">"direct, focused on service and benefits"</span>,
+  <span class="s">"technical, with specific local value"</span>,
+  <span class="s">"keywords integrated naturally"</span>
+];
+<span class="c">// local keywords reached positions 2–3</span>
+<span class="k">export default</span> { seo: <span class="k">true</span>, wordpress: <span class="k">true</span> };</pre>
+          <div class="results-links">
+            <a href="/seo-works-and-wins/" class="btn btn-ghost">See all SEO results →</a>
+          </div>
         </div>
       </div>
     </section>
 
     <!-- ABOUT -->
-    <section class="section" id="about">
-      <div class="container">
-        <div class="section-heading">
-          <p class="eyebrow">ABOUT ME</p>
-          <h2>
-            Technical thinking.
-            <span>Creative execution.</span>
-          </h2>
+    <section id="about" style="padding-top:0">
+      <div class="container about">
+        <div class="photo-frame">
+          <img src="/assets/1000026392-1024x1024.webp" width="1024" height="1024" alt="Jayvee Rondina" loading="lazy" />
+          <span class="mono">// jayvee.rondina</span>
         </div>
-
-        <div class="about-grid">
-          <div class="about-copy">
-            <p class="large-text">
-              SEO Specialist and former Software Engineer with nearly
-              4 years of experience developing and executing SEO
-              strategies that improve organic visibility, website
-              authority, traffic, and lead generation.
-            </p>
-            <p>
-              Experienced in managing multiple websites, conducting
-              technical audits, implementing content strategies,
-              and optimizing WordPress websites for search engines
-              and user experience.
-            </p>
-            <p>
-              My technical background in web development allows me
-              to seamlessly connect SEO strategy with development
-              initiatives.
-            </p>
-            <a href="#contact" class="text-link">
-              Let's work together →
-            </a>
-          </div>
-
-          <div class="about-details">
-            <div><strong>Role</strong> <span>SEO Specialist</span></div>
-            <div><strong>Background</strong> <span>Software Engineering</span></div>
-            <div><strong>Specialization</strong> <span>SEO &amp; WordPress</span></div>
-            <div><strong>Experience</strong> <span>2021 — Present</span></div>
-            <div><strong>Focus</strong> <span>Organic Growth</span></div>
-          </div>
+        <div>
+          <span class="tag">§ 04 · About</span>
+          <h2>An engineer who learned SEO, not the other way around.</h2>
+          <p>I started as a software engineer building web solutions, then spent nearly 4 years in SEO: managing multiple websites, running technical audits, writing content strategies and optimizing WordPress sites for search and users.</p>
+          <p>That mix means I can fix the code <em>and</em> the content. No hand-offs between a developer and an SEO agency, and nothing lost in between.</p>
+          <ul class="timeline">
+            <li><span class="mono">2026</span><b>SEO Content Developer</b>: content strategies across multiple websites</li>
+            <li><span class="mono">2023–24</span><b>SEO Specialist</b>: authority, backlinks, traffic and keyword growth</li>
+            <li><span class="mono">2023</span><b>Project Management</b>: website fixes, monitoring, UI/UX and SEO</li>
+            <li><span class="mono">2021</span><b>Software Engineer</b>: web development solutions</li>
+          </ul>
         </div>
       </div>
     </section>
 
-    <!-- EXPERIENCE -->
-    <section class="experience-section" id="experience">
+    <!-- PROCESS -->
+    <section id="process" style="padding-top:0">
       <div class="container">
-        <div class="section-heading">
-          <p class="eyebrow">WORK BACKGROUND</p>
-          <h2>
-            My professional
-            <span>journey.</span>
-          </h2>
+        <div class="section-head">
+          <div><span class="tag">§ 05 · Process</span><h2>From audit to growth in 4 steps.</h2></div>
         </div>
-
-        <div class="timeline">
-          <div class="timeline-item">
-            <div class="timeline-year">2026</div>
-            <div class="timeline-card">
-              <span class="timeline-number">01</span>
-              <h3>SEO Content Developer</h3>
-              <p>Handle multiple websites and implement high-quality SEO content strategies to increase organic traffic and sales.</p>
-            </div>
-          </div>
-
-          <div class="timeline-item">
-            <div class="timeline-year">2024</div>
-            <div class="timeline-card">
-              <span class="timeline-number">02</span>
-              <h3>SEO Specialist</h3>
-              <p>Handle multiple websites and implement high-quality SEO strategies to increase Domain Authority, backlinks, organic traffic, and organic keywords.</p>
-            </div>
-          </div>
-
-          <div class="timeline-item">
-            <div class="timeline-year">2023</div>
-            <div class="timeline-card">
-              <span class="timeline-number">03</span>
-              <h3>SEO Specialist</h3>
-              <p>Develop websites from scratch and implement high-quality SEO strategies to improve visibility in search engine results.</p>
-            </div>
-          </div>
-
-          <div class="timeline-item">
-            <div class="timeline-year">2023</div>
-            <div class="timeline-card">
-              <span class="timeline-number">04</span>
-              <h3>Project Management</h3>
-              <p>Provide quality services to clients including website monitoring, website fixes, UI/UX implementation, and SEO.</p>
-            </div>
-          </div>
-
-          <div class="timeline-item">
-            <div class="timeline-year">2021</div>
-            <div class="timeline-card">
-              <span class="timeline-number">05</span>
-              <h3>Software Engineer</h3>
-              <p>Develop software solutions to address issues focused on and related to web development.</p>
-            </div>
-          </div>
+        <div class="steps">
+          <div><span class="tag">Step 01</span><h3>Audit</h3><p>A free review of your site, competitors and keywords.</p><span class="out mono">→ audit report</span></div>
+          <div><span class="tag">Step 02</span><h3>Blueprint</h3><p>A clear plan, scope and price. No surprises.</p><span class="out mono">→ roadmap</span></div>
+          <div><span class="tag">Step 03</span><h3>Build &amp; optimize</h3><p>Development and SEO, done together.</p><span class="out mono">→ live improvements</span></div>
+          <div><span class="tag">Step 04</span><h3>Measure</h3><p>A monthly report on rankings, traffic and leads.</p><span class="out mono">→ growth report</span></div>
         </div>
       </div>
     </section>
 
-    <!-- SERVICES -->
-    <section class="section services-section" id="services">
+    <!-- FAQ -->
+    <section id="faq" style="padding-top:0">
       <div class="container">
-        <div class="section-heading center">
-          <p class="eyebrow">SERVICES I CAN OFFER</p>
-          <h2>
-            What I
-            <span>do.</span>
-          </h2>
-        </div>
-
-        <div class="services-grid">
-          <article class="service-card">
-            <div class="service-icon">↗</div>
-            <span class="service-number">01</span>
-            <h3>Web Development</h3>
-            <p>I develop and maintain WordPress websites using Elementor while implementing effective UI/UX practices to create intuitive, high-performing, and user-focused digital experiences.</p>
-            <div class="service-tags">
-              <span>WordPress</span>
-              <span>Elementor</span>
-              <span>UI/UX</span>
-            </div>
-          </article>
-
-          <article class="service-card service-purple">
-            <div class="service-icon">◎</div>
-            <span class="service-number">02</span>
-            <h3>Search Engine Optimization</h3>
-            <p>I implement effective SEO strategies and create high-quality content that improves search visibility, strengthens brand authority, and drives measurable growth across key SEO performance metrics.</p>
-            <div class="service-tags">
-              <span>Technical SEO</span>
-              <span>Content</span>
-              <span>Organic Growth</span>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- SKILLS -->
-    <section class="skills-section">
-      <div class="container">
-        <div class="section-heading">
-          <p class="eyebrow">MY SKILL SET</p>
-          <h2>
-            Tools &amp; areas of
-            <span>expertise.</span>
-          </h2>
-        </div>
-
-        <div class="skills-grid">
-          <div class="skill-card">
-            <div class="skill-top"><span>01</span> <strong>WordPress</strong></div>
-            <div class="skill-bar"><span style="width: 92%"></span></div>
-            <p>WordPress / Elementor</p>
-          </div>
-          <div class="skill-card">
-            <div class="skill-top"><span>02</span> <strong>SEO</strong></div>
-            <div class="skill-bar"><span style="width: 95%"></span></div>
-            <p>Search Engine Optimization</p>
-          </div>
-          <div class="skill-card">
-            <div class="skill-top"><span>03</span> <strong>SEO Content</strong></div>
-            <div class="skill-bar"><span style="width: 90%"></span></div>
-            <p>SEO Content Strategy</p>
-          </div>
-          <div class="skill-card">
-            <div class="skill-top"><span>04</span> <strong>HTML &amp; CSS</strong></div>
-            <div class="skill-bar"><span style="width: 88%"></span></div>
-            <p>Web Development</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- WORK / RESULTS -->
-    <section class="section work-section" id="work">
-      <div class="container">
-        <div class="section-heading">
-          <p class="eyebrow">SEO WORKS &amp; WINS</p>
-          <h2>
-            Turning strategy into
-            <span>growth.</span>
-          </h2>
-          <p>My SEO work focuses on improving organic visibility, authority, traffic, keywords, and conversions through technical optimization and content strategy.</p>
-        </div>
-
-        <div class="results-grid">
-          <div class="result-card">
-            <span>01</span>
-            <h3>Organic Traffic</h3>
-            <p>Strategies designed to increase qualified organic visitors.</p>
-          </div>
-          <div class="result-card">
-            <span>02</span>
-            <h3>Organic Keywords</h3>
-            <p>Improve search visibility across relevant keyword opportunities.</p>
-          </div>
-          <div class="result-card">
-            <span>03</span>
-            <h3>Domain Authority</h3>
-            <p>Build stronger website authority through strategic SEO and backlinks.</p>
-          </div>
-          <div class="result-card">
-            <span>04</span>
-            <h3>Lead Generation</h3>
-            <p>Optimize websites and content to support measurable business growth.</p>
-          </div>
+        <div class="section-head"><div><span class="tag">§ 06 · FAQ</span><h2>Questions clients ask.</h2></div></div>
+        <div class="faq">
+          <details open><summary>How long does SEO take to show results?</summary><p>Technical fixes can show impact within weeks. Content and link building usually show steady growth over 3 to 6 months. I report monthly so you can see what is moving.</p></details>
+          <details><summary>Can you build my website and do the SEO?</summary><p>Yes. That is my specialty. Because I build in WordPress myself, SEO is part of the structure, speed and content from day one instead of a fix-it-later project.</p></details>
+          <details><summary>Will a redesign hurt my current rankings?</summary><p>Not if it is done carefully. I map existing URLs, keep or redirect them properly and carry over on-page SEO so you keep the rankings you have already earned.</p></details>
+          <details><summary>What do I get in the free audit?</summary><p>A short report covering your biggest technical SEO issues, quick wins and keyword opportunities, with clear next steps. No obligation.</p></details>
         </div>
       </div>
     </section>
 
     <!-- CONTACT -->
-    <section class="contact-section" id="contact">
-      <div class="container contact-content">
-        <div class="contact-decoration">✦</div>
-        <p class="eyebrow">HAVE A PROJECT?</p>
-        <h2>
-          Let's build something
-          <span>worth finding.</span>
-        </h2>
-        <p>Whether you need a WordPress website, SEO strategy, technical optimization, or SEO content, let's talk about how I can help.</p>
-
-        <div class="contact-buttons">
-          <a href="mailto:jrondina1109@gmail.com" class="btn btn-primary">Contact Me ↗</a>
-          <a href="/assets/Jayvee_Rondina_Resume.pdf" class="btn btn-light" download>Download Resume</a>
-        </div>
-
-        <div class="social-links">
-          <a href="https://www.linkedin.com/in/jayvee-rondina-7b73b1191/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-          <a href="mailto:jrondina1109@gmail.com">Email</a>
+    <section id="contact" style="padding-top:0">
+      <div class="container">
+        <div class="final">
+          <span class="tag">§ 07 · Start here</span>
+          <h2>Send me your URL. I'll send back the blueprint.</h2>
+          <p>A free audit covering technical issues, quick wins and keyword gaps. Tell me your website and what you need help with.</p>
+          <div class="cta-row">
+            <a href="mailto:jrondina1109@gmail.com?subject=Free%20site%20audit%20request&amp;body=Website%20URL%3A%20%0AWhat%20I%20need%20help%20with%20(SEO%2C%20WordPress%2C%20or%20both)%3A%20" class="btn btn-primary">Get my free audit →</a>
+            <a href="/assets/Jayvee_Rondina_Resume.pdf" class="btn btn-ghost" download>Download resume</a>
+          </div>
+          <div class="socials">
+            <a href="https://www.linkedin.com/in/jayvee-rondina-7b73b1191/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+            <a href="mailto:jrondina1109@gmail.com">jrondina1109@gmail.com</a>
+          </div>
         </div>
       </div>
     </section>
   </main>
 
-  <!-- FOOTER -->
   <footer class="footer">
     <div class="container">
-      <p>
-        © <span id="year"></span>
-        Jayvee Rondina.
-        All rights reserved.
-      </p>
-      <p>
-        SEO Specialist · WordPress Developer · Engineer
-      </p>
+      <p>© <span id="year">2026</span> Jayvee Rondina. All rights reserved.</p>
+      <p class="mono">SEO Specialist · WordPress Developer · Engineer</p>
     </div>
   </footer>
 
